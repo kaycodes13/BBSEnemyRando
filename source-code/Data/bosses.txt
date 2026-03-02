@@ -1,0 +1,33 @@
+﻿b10cd00	Easy	Cursed Carriage
+b01he00	Easy	Hades
+b30he00	Easy	Zack (Helmet)
+b10ex00	Easy	Vanitas
+b20ls00	Easy	Sparky
+b01pp00	Easy	Captain Hook
+b20pp00	Easy	Peter Pan
+b01sb00	Easy	Maleficent
+b10sb00	Easy	Wheel Master
+b01sw00	Easy	Mad Treant
+b10sw00	Easy	Spirit of the Magic Mirror
+b01cd00	Medium	Symphony Master
+b10ex01	Medium	Vanitas (Low AI)
+b10ex02	Medium	Vanitas (Final Battle)
+b10he00	Medium	Ice Titan
+b40he00	Medium	Zack (Helmetless)
+b32ex00	Medium	Braig
+b02ls00	Medium	Metamorphosis
+b10ls00	Medium	Gantu
+b03sb00	Medium	Maleficent Dragon
+b20ex00	Endgame	Eraqus
+b11ex00	Endgame	Vanitas (Unmasked)
+b30ex00	Endgame	Braig (Scarred)
+b40ex00	Endgame	Master Xehanort
+b50ex00	Endgame	Terra-Xehanort
+b63ex00	Endgame	Ventus=Vanitas
+b02ex00	Endgame	Red Eyes
+b51ex00	Superboss	Terra-Xehanort 2
+b52ex00	Superboss	Terra-Xehanort + Guardian
+b12ex00	Superboss	Vanitas Lingering Spirit
+b81vs00	Superboss	Armor of Eraqus
+b85vs00	Superboss	No Heart
+b01ex00	Superboss	Mysterious Figure

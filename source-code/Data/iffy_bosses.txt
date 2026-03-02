@@ -1,0 +1,8 @@
+﻿b20cd00		Lucifer
+b01rg00		Trinity Armor (Head)
+b01vs00		Mimic Master
+b10vs00		Iron Imprisoner I
+b11vs00		Iron Imprisoner II
+b12vs00		Iron Imprisoner III
+b13vs00		Iron Imprisoner IV
+b83vs00		Monstro

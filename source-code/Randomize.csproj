@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="README.md" />
+    <EmbeddedResource Include="Data\**\*" />
+    <EmbeddedResource Update="Data\config.yml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <Target Name="CopyExe" AfterTargets="PostBuildEvent">
+    <ItemGroup>
+      <Binaries Include="$(TargetDir)/$(TargetName).exe" LocalDir="/" />
+      <Binaries Include="$(TargetDir)/$(TargetName).dll" LocalDir="/" />
+      <Binaries Include="$(TargetDir)/$(TargetName).pdb" LocalDir="/" />
+      <Binaries Include="$(TargetDir)/$(TargetName).runtimeconfig.json" LocalDir="/" />
+      <Binaries Include="$(TargetDir)/Data/config.yml" LocalDir="/" />
+      <Binaries Include="README.md" LocalDir="/" />
+    </ItemGroup>
+    <Copy SourceFiles="@(Binaries)" DestinationFolder="$(ProjectDir)/../%(Binaries.LocalDir)" />
+  </Target>
+
+</Project>

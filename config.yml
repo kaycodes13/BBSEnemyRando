@@ -1,0 +1,35 @@
+﻿# A seed to use when randomizing the game. If left blank, a random seed will be generated.
+# Accepted values: any positive number
+seed: 
+
+# Whether or not groups of regular enemies are randomized.
+# Accepted values: true, false
+randomizeEnemies: true
+
+# How enemy randomization should be handled.
+# Accepted values: OneToOne, PerEncounter
+# OneToOne means that each type of enemy will always be replaced by another consistently;
+# e.g. all Floods become Scrappers.
+# PerEncounter means that enemies are re-randomized for each individual spawn group.
+# e.g. in one spawn group Floods become Scrappers, in another Floods become Bruisers.
+enemyRandomizationStyle: PerEncounter
+
+# The maximum strength of bosses allowed to randomize into regular enemy spawns.
+# See README for the category each boss is in.
+# Accepted values: None, Easy, Medium, Endgame, Superboss
+allowBossesAsEnemies: None
+
+# Whether or not bosses are randomized.
+# Accepted values: true, false
+randomizeBosses: true
+
+# The maximum strength of bosses included in the boss randomization pool.
+# Bosses above the selected strength will remain in their vanilla locations.
+# See README for the category each boss is in.
+# Accepted values: None, Easy, Medium, Endgame, Superboss
+maxBossStrength: Medium
+
+# If true, there will be a rare chance that a boss is replaced by
+# a normal enemy instead of another boss.
+# Accepted values: true, false
+allowEnemiesAsBosses: false

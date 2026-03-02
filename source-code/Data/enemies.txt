@@ -1,0 +1,51 @@
+﻿m01ex00	Flood
+m02ex00	Scrapper
+m03ex00	Bruiser
+m04ex00	Red Hot Chili
+m05ex00	Monotrucker
+m06ex00	Thornbite
+m07ex00	Shoegazer
+m09ex00	Archraven
+m10ex00	Hareraiser
+m11ex00	Jellyshade 1
+m12ex00	Tank Toppler
+m13ex00	Vile Phial
+m14ex00	Sonic Blaster
+m15ex00	Triple Wrecker
+m16ex00	Wild Bruiser
+m17ex00	Blue Sea Salt
+m18ex00	Yellow Mustard
+m19ex00	Mandrake
+m20ex00	Buckle Bruiser
+m21ex00	Chrono Twister
+m22ex00	Axe Flapper
+m23ex00	Prize Pod 1
+m25ex00	Blobmob
+m26ex00	Orbs of Light
+m40ex00	Shadow
+m41ex00	Neoshadow
+m42ex00	Darkball
+m01vs00	Flood (VS)
+m02vs00	Scrapper (VS)
+m03vs00	Bruiser (VS)
+m04vs00	Red Hot Chili (VS)
+m05vs00	Monotrucker (VS)
+m06vs00	Thornbite (VS)
+m07vs00	Shoegazer (VS)
+m08vs00	Spiderchest (VS)
+m09vs00	Archraven (VS)
+m10vs00	Hareraiser (VS)
+m11vs00	Jellyshade 1 (VS)
+m12vs00	Tank Toppler (VS)
+m13vs00	Vile Phial (VS)
+m14vs00	Sonic Blaster (VS)
+m15vs00	Triple Wrecker (VS)
+m16vs00	Wild Bruiser (VS)
+m17vs00	Blue Sea Salt (VS)
+m18vs00	Yellow Mustard (VS)
+m19vs00	Mandrake (VS)
+m20vs00	Buckle Bruiser (VS)
+m21vs00	Chrono Twister (VS)
+m22vs00	Axe Flapper (VS)
+m01sb00	Pork Minion (SB)
+m02sb00	Eagle Minion (SB)
